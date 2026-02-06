@@ -1,2 +1,5 @@
-# random-fact-2026-02-06T06-22-20.960Z-362random-fact-2026-02-06T06-22-20.960Z-362
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+The reason why hair turns gray as we age is because the pigment cells in the hair follicle start to die, which is responsible for producing "melanin" which gives the hair colour
+
+*Generated on 2026-02-06T06:22:22.678Z*
